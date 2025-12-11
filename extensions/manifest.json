@@ -1,14 +1,34 @@
 {
-    "name": "extension",
-    "description": "extension",
-    "version": "1.0.0",
-    "browser_action": {
-      "default_popup": "./dist/index.html"
-    },
-    "permissions": [
-      "bookmarks",
-      "tabs",
-      "activeTab"
-    ],
-    "manifest_version": 2
-  }
+  "name": "バリューブックス価格チェッカー",
+  "description": "Amazonの商品ページでバリューブックスの価格と在庫を自動表示",
+  "version": "1.0.0",
+  "manifest_version": 3,
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "バリューブックス価格チェッカー"
+  },
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://www.amazon.co.jp/*",
+    "https://www.valuebooks.jp/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.amazon.co.jp/dp/*",
+        "https://www.amazon.co.jp/*/dp/*",
+        "https://www.amazon.co.jp/gp/product/*"
+      ],
+      "js": ["content/content.js"],
+      "css": ["content/content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

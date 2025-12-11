@@ -1,0 +1,48 @@
+/**
+ * バリューブックス価格チェッカー - Content Script Styles
+ */
+
+/* オーバーレイのアニメーション */
+#valuebooks-overlay {
+  animation: slideInRight 0.3s ease-out;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* スクロールバーのスタイル */
+#valuebooks-overlay::-webkit-scrollbar {
+  width: 8px;
+}
+
+#valuebooks-overlay::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+#valuebooks-overlay::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+#valuebooks-overlay::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* レスポンシブ対応 */
+@media (max-width: 768px) {
+  #valuebooks-overlay {
+    width: calc(100% - 40px) !important;
+    right: 20px !important;
+    top: 10px !important;
+  }
+}
+

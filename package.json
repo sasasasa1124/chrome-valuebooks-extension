@@ -1,18 +1,23 @@
 {
+  "name": "valuebooks-price-checker",
+  "version": "1.0.0",
+  "description": "Amazonの商品ページでバリューブックスの価格を表示するChrome拡張機能",
   "dependencies": {
-    "next": "^9.1.3",
-    "react": "^16.11.0",
-    "react-dom": "^16.11.0"
+    "next": "^16.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
   },
   "scripts": {
     "dev": "next dev",
     "start": "next start",
     "build": "next build",
-    "export": "next build && next export -o extensions/dist"
+    "export": "next build && cp -r out/* extensions/dist/",
+    "build:extension": "npm run export && cp extensions/manifest.json extensions/dist/ && cp -r extensions/content extensions/dist/ 2>/dev/null || true"
   },
   "devDependencies": {
-    "@types/node": "^12.12.7",
-    "@types/react": "^16.9.11",
-    "typescript": "^3.7.2"
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.1",
+    "@types/react-dom": "^19.0.1",
+    "typescript": "^5.7.2"
   }
 }
