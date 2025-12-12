@@ -84,3 +84,9 @@ typings/
 
 out/
 package-lock.json
+
+# Chrome Extension package files
+*.pem
+*.crx
+extensions/dist.pem
+extensions/dist.crx

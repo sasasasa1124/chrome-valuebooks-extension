@@ -1,5 +1,5 @@
 {
-  "name": "バリューブックス価格チェッカー",
+  "name": "バリューブックス在庫チェッカー",
   "description": "Amazonの商品ページでバリューブックスの価格と在庫を自動表示",
   "version": "1.0.3",
   "manifest_version": 3,

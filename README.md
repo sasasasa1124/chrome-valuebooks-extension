@@ -1,4 +1,4 @@
-# バリューブックス価格チェッカー 📚
+# バリューブックス在庫チェッカー 📚
 
 Amazonの商品ページで**バリューブックスの中古本価格を自動的に表示**するChrome拡張機能です。
 
@@ -215,7 +215,7 @@ next-js-chrome-extension-starterkit/
 ### Background Service Workerのログを確認する方法
 
 1. `chrome://extensions/` を開く
-2. 「バリューブックス価格チェッカー」の「service worker」リンクをクリック
+2. 「バリューブックス在庫チェッカー」の「service worker」リンクをクリック
 3. DevToolsが開き、`[Background]`のログが確認できます
 
 ## 🔒 セキュリティ対策

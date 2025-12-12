@@ -17,7 +17,7 @@ const IndexPage = () => {
           color: '#333',
           margin: '0 0 8px 0'
         }}>
-          📚 バリューブックス価格チェッカー
+          📚 バリューブックス在庫チェッカー
         </h1>
         <p style={{
           fontSize: '12px',
