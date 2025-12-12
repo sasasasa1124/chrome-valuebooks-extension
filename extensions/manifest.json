@@ -1,16 +1,10 @@
 {
   "name": "バリューブックス価格チェッカー",
   "description": "Amazonの商品ページでバリューブックスの価格と在庫を自動表示",
-  "version": "1.0.0",
+  "version": "1.0.3",
   "manifest_version": 3,
-  "icons": {
-    "16": "icons/icon16.png",
-    "48": "icons/icon48.png",
-    "128": "icons/icon128.png"
-  },
-  "action": {
-    "default_popup": "index.html",
-    "default_title": "バリューブックス価格チェッカー"
+  "background": {
+    "service_worker": "background.js"
   },
   "permissions": [
     "activeTab"
@@ -22,9 +16,7 @@
   "content_scripts": [
     {
       "matches": [
-        "https://www.amazon.co.jp/dp/*",
-        "https://www.amazon.co.jp/*/dp/*",
-        "https://www.amazon.co.jp/gp/product/*"
+        "https://www.amazon.co.jp/*"
       ],
       "js": ["content/content.js"],
       "css": ["content/content.css"],

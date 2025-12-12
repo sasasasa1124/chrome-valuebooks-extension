@@ -11,8 +11,7 @@
     "dev": "next dev",
     "start": "next start",
     "build": "next build",
-    "export": "next build && cp -r out/* extensions/dist/",
-    "build:extension": "npm run export && cp extensions/manifest.json extensions/dist/ && cp -r extensions/content extensions/dist/ 2>/dev/null || true"
+    "build:extension": "node scripts/build-extension.js"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",

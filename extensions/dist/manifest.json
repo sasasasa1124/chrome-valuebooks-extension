@@ -1,0 +1,26 @@
+{
+  "name": "バリューブックス価格チェッカー",
+  "description": "Amazonの商品ページでバリューブックスの価格と在庫を自動表示",
+  "version": "1.0.3",
+  "manifest_version": 3,
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://www.amazon.co.jp/*",
+    "https://www.valuebooks.jp/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.amazon.co.jp/*"
+      ],
+      "js": ["content/content.js"],
+      "css": ["content/content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
